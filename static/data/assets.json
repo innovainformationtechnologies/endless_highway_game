@@ -1,0 +1,26 @@
+{
+    "audio":[
+        {
+            "name":"woosh",
+            "path":"./static/audio/425705__moogy73__woosh_medium_03.wav"
+        },
+        {
+            "name":"scrape",
+            "path":"./static/audio/682371__pnmcarrierailfan__car-crash-elements-sideswipe-01.mp3"
+        },
+        {
+            "name":"crash",
+            "path":"./static/audio/807437__logicogonist__car-crash-long-1.wav"
+        },
+        {
+            "name":"console_bgm",
+            "path":"./static/audio/24_8_27 console.mp3"
+        }
+    ],
+    "models":[
+        {
+            "name":"urbana_sedan",
+            "path":"./static/models/Aether Urbana.gltf"
+        }
+    ]
+}

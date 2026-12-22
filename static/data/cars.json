@@ -1,14 +1,15 @@
 {
-  "scale": "0-100",
   "cars": [
     {
-      "id": "hatchback",
-      "name": "Small Hatchback",
+      "id": "urbana_sedan",
+      "name": "Aether Urbana",
+      "color": "#FF0011",
       "stats": {
-        "weight": 40,
-        "power": 55,
-        "durability": 15,
-        "size": 50
+        "weight":120,
+        "power":1830,
+        "durability": 20,
+        "size": 50,
+        "friction": 0.2
       },
       "notes": "Nimble starter. Single hit totals it, barely survives a scrape.",
       "unlock": {
@@ -16,7 +17,7 @@
       }
     },
     {
-      "id": "crossover",
+      "id": "2",
       "name": "Midsize Crossover",
       "stats": {
         "weight": 60,
@@ -30,7 +31,7 @@
       }
     },
     {
-      "id": "jdm_tuner",
+      "id": "3",
       "name": "JDM Tuner",
       "stats": {
         "weight": 45,
@@ -45,7 +46,7 @@
       }
     },
     {
-      "id": "luxury_truck",
+      "id": "4",
       "name": "Escalade-Type Truck",
       "stats": {
         "weight": 90,
@@ -55,13 +56,13 @@
       },
       "notes": "Tank. Survives a full rear-end hit, widest hitbox, slowest lane changes.",
       "unlock": {
-        "type": "combo_ending_scrapes",
+        "type": "scrape",
         "min_combo_size": 5,
         "count": 10
       }
     },
     {
-      "id": "supercar_80s",
+      "id": "5",
       "name": "80s Supercar",
       "stats": {
         "weight": 55,
@@ -75,7 +76,5 @@
         "min_combo": 30
       }
     }
-  ],
-  "size_note": "size is mainly width and drives hitbox width",
-  "unlock_note": "all thresholds are placeholders to tune"
+  ]
 }

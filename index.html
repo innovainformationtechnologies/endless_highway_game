@@ -148,7 +148,7 @@
     #help{
       opacity: 1;
       transition: all 1s ease-in-out !important;
-      .hide{
+      &.hide{
         opacity: 0;
       }
     }
@@ -162,7 +162,7 @@
 <body>
   <div id="welcome" class="menu visible">
     <p id="version"></p>
-    <h1>Welcome...</h1>
+    <h1 id="status">Welcome...</h1>
     <button id="continue" class="control-btn">Tap to Continue</p>
   </div>
   <div id="main_menu" class="menu">
@@ -193,7 +193,7 @@
           <span id="weight_label">Weight</span>
         </div>
         <div>
-          <input type="range" min="0" max="1" value=".5" step=".001" id="friction">
+          <input type="range" min="0" max=".6" value=".5" step=".001" id="friction">
           <span id="friction_label">Friction</span>
         </div>
         <div>
@@ -201,14 +201,19 @@
           <span id="scrape_box_offset_label">Scrape Box Offset</span>
         </div>
         <div>
-          <input type="range" min="0" max="10" value="1" id="traffic_density">
+          <input type="range" min="0" max="5" value="1" id="traffic_density">
           <span id="traffic_density_label">Traffic Density</span>
         </div>
     </div>
   </div>
 
-  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
-  <script src="scripts/audioSystem.js" type="module"></script>
+  <script src="https://cdn.skypack.dev/three@0.129.0/build/three.module.js" type="module"></script>
+  <script src="https://cdn.skypack.dev/three@0.129.0/examples/jsm/controls/OrbitControls.js" type="module"></script>
+  <script src="https://cdn.skypack.dev/three@0.129.0/examples/jsm/loaders/GLTFLoader.js" type="module"></script>
+  <script src="scripts/utils.js"></script>
+  <script src="scripts/audioSystem.js"></script>
+  <script src="scripts/visualSystem.js"></script>
+  <script src="scripts/car.js"></script>
   <script src="game.js" type="module"></script>
 
 </body>
